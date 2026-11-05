@@ -66,7 +66,7 @@ defmodule ExBackendWeb.Amqp.AmqpController do
 
     case HTTPoison.get(url, headers) do
       {:ok, %HTTPoison.Response{status_code: 200, body: body}} ->
-        Poison.decode(body)
+        Jason.decode(body)
 
       error ->
         Logger.error("Unable to connect to #{url} | #{inspect(error)}")

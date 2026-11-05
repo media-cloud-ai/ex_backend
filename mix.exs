@@ -5,7 +5,7 @@ defmodule ExBackend.Mixfile do
     [
       app: :ex_backend,
       version: "1.9.0-rc19",
-      elixir: "~> 1.9",
+      elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       test_coverage: [tool: ExCoveralls],
@@ -50,16 +50,12 @@ defmodule ExBackend.Mixfile do
         :ecto_sql,
         :httpoison,
         :jason,
-        :libvault,
         :phoenix_ecto,
-        :poison,
         :postgrex,
         :runtime_tools,
-        :timex,
         :elixir_make,
         :parse_trans,
-        :step_flow,
-        :tesla
+        :step_flow
       ]
     ]
   end
@@ -82,7 +78,7 @@ defmodule ExBackend.Mixfile do
       {:certifi, "~> 2.4"},
       {:comeonin, "~> 5.1"},
       {:cors_plug, "~> 2.0"},
-      {:cowboy, "~> 2.14.0"},
+      {:cowboy, "~> 2.16"},
       {:credo, "~> 1.7.5", only: [:dev, :test], runtime: false},
       {:ecto, "~> 3.11"},
       {:ecto_sql, "~> 3.11"},
@@ -92,13 +88,12 @@ defmodule ExBackend.Mixfile do
       {:ex_imdb_sniffer, "~> 0.1.1"},
       {:ex_mock, "~> 0.1.1", only: :test},
       {:fake_server, "~> 2.1", only: :test},
-      {:gettext, "~> 0.24.0"},
-      {:hackney, "~> 1.6"},
+      {:gettext, "~> 0.26.0"},
+      {:hackney, "~> 4.0"},
       # FIXME: httpoison is deprecated! Should be replaced by tesla
-      {:httpoison, "~> 1.6"},
+      {:httpoison, "~> 3.0.0"},
       {:jason, "~> 1.1"},
       {:lager, "3.8.0"},
-      {:libvault, "~> 0.2.1"},
       {:mix_audit, "~> 1.0", only: [:dev, :test], runtime: false},
       {:open_api_spex, "~> 3.18"},
       {:phoenix, "~> 1.7.12"},
@@ -112,15 +107,12 @@ defmodule ExBackend.Mixfile do
       {:pow_assent, "~> 0.4.18"},
       {:plug, "~> 1.15.1"},
       {:plug_cowboy, "~> 2.7"},
-      {:postgrex, "~> 0.17.0"},
+      {:postgrex, "~> 0.22.2"},
       {:ranch, "~> 2.2.0"},
-      {:remote_dockers, "1.4.0"},
       {:sigaws, "~> 0.7.2"},
       {:ssl_verify_fun, "~> 1.1"},
-      {:step_flow, "1.9.0-rc2"},
+      {:step_flow, "1.9.0"},
       {:sobelow, "~> 0.8", only: :dev},
-      {:tesla, "~> 1.4.0"},
-      {:timex, "~> 3.6"},
       {:uuid, "~> 1.1"}
     ]
   end

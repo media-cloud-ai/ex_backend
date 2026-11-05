@@ -19,7 +19,7 @@ stages:
     - publish
 
 default:
-  image: elixir:1.16.2-otp-26
+  image: elixir:1.17.3-otp-27
 
 include:
   - project: 'media-cloud-ai/ci/pipelines'
