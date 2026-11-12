@@ -1,4 +1,4 @@
-FROM elixir:1.15.7-otp-26-alpine AS ex_builder
+FROM hexpm/elixir:1.17.3-erlang-27.3.4.19-alpine-3.22.8 AS ex_builder
 
 ARG customAppPort=8080
 ARG customAppHost=localhost
@@ -46,7 +46,7 @@ RUN mix deps.get && \
     mix openapi.backend && \
     mix phx.digest
 
-FROM alpine:3.19.9
+FROM alpine:3.22.8
 
 WORKDIR /app
 
