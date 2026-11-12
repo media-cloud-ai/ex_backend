@@ -46,7 +46,7 @@ RUN mix deps.get && \
     mix openapi.backend && \
     mix phx.digest
 
-FROM alpine:3.22.5
+FROM alpine:3.22.8
 
 WORKDIR /app
 
@@ -55,6 +55,7 @@ ARG customAppPort=8080
 ENV PORT $customAppPort
 
 RUN apk update && \
+    apk upgrade && \
     apk add bash openssl curl libstdc++
 
 COPY --from=ex_builder /app/_build/prod/rel/ex_backend .
