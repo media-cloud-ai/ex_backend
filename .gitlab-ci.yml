@@ -19,7 +19,7 @@ stages:
     - publish
 
 default:
-  image: elixir:1.16.2-otp-26
+  image: elixir:1.17.3-otp-27
 
 include:
   - project: 'media-cloud-ai/ci/pipelines'
@@ -56,7 +56,7 @@ mix_openapi:
       fi
 
 ts_lint:
-  image: node:14
+  image: node:22
   tags:
     - mcai
   before_script:
@@ -74,7 +74,7 @@ ts_lint:
       - tags
 
 ts_format:
-  image: node:14
+  image: node:22
   tags:
     - mcai
   before_script:

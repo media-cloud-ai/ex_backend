@@ -4,8 +4,8 @@ defmodule ExBackendWeb.AuthCase do
   import Ecto.Changeset
   import Plug.Conn
 
-  alias ExBackendWeb.Auth.APIAuthPlug
   alias ExBackend.{Accounts, Repo}
+  alias ExBackendWeb.Auth.APIAuthPlug
 
   def add_user(first_name, last_name, email, roles \\ []) do
     user = %{first_name: first_name, last_name: last_name, email: email, roles: roles}

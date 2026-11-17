@@ -18,7 +18,7 @@ defmodule ExBackendWeb.ImdbController do
 
     response =
       String.slice(body, (6 + String.length(query))..-2)
-      |> Poison.decode!()
+      |> Jason.decode!()
 
     conn
     |> json(response)

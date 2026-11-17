@@ -14,7 +14,7 @@ defmodule Mix.Tasks.GenerateDocumentation do
       BlueBird.Generator.run()
       |> Map.delete(:contact)
       |> Map.delete(:license)
-      |> Poison.encode!()
+      |> Jason.encode!()
 
     IO.binwrite(file, documentation)
     File.close(file)
