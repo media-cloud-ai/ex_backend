@@ -5,7 +5,7 @@ defmodule ExBackend.Mixfile do
     [
       app: :ex_backend,
       version: "1.9.0-rc21",
-      elixir: "~> 1.9",
+      elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       test_coverage: [tool: ExCoveralls],
@@ -107,15 +107,12 @@ defmodule ExBackend.Mixfile do
       {:pow_assent, "~> 0.4.18"},
       {:plug, "~> 1.15.1"},
       {:plug_cowboy, "~> 2.7"},
-      {:poison, "~> 4.0"},
       {:postgrex, "~> 0.22.2"},
       {:ranch, "~> 2.2.0"},
       {:sigaws, "~> 0.7.2"},
       {:ssl_verify_fun, "~> 1.1"},
       {:step_flow, "1.9.1-rc1"},
       {:sobelow, "~> 0.8", only: :dev},
-      {:tesla, "~> 1.14"},
-      {:timex, "~> 3.6"},
       {:uuid, "~> 1.1"}
     ]
   end
