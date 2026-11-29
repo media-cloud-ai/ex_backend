@@ -23,7 +23,7 @@ defmodule ExBackendWeb do
       use BlueBird.Controller
       import Plug.Conn
       import ExBackendWeb.Router.Helpers
-      import ExBackendWeb.Gettext
+      use Gettext, backend: ExBackendWeb.Gettext
     end
   end
 
@@ -43,7 +43,7 @@ defmodule ExBackendWeb do
 
       import ExBackendWeb.Router.Helpers
       import ExBackendWeb.ErrorHelpers
-      import ExBackendWeb.Gettext
+      use Gettext, backend: ExBackendWeb.Gettext
     end
   end
 
@@ -58,7 +58,7 @@ defmodule ExBackendWeb do
   def channel do
     quote do
       use Phoenix.Channel
-      import ExBackendWeb.Gettext
+      use Gettext, backend: ExBackendWeb.Gettext
     end
   end
 

@@ -4,7 +4,7 @@ defmodule ExBackend.Mixfile do
   def project do
     [
       app: :ex_backend,
-      version: "1.9.0-rc20",
+      version: "1.9.0-rc21",
       elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
@@ -79,7 +79,7 @@ defmodule ExBackend.Mixfile do
       {:comeonin, "~> 5.1"},
       {:cors_plug, "~> 2.0"},
       {:cowboy, "~> 2.16"},
-      {:credo, "~> 1.7.5", only: [:dev, :test], runtime: false},
+      {:credo, "~> 1.7.7", only: [:dev, :test], runtime: false},
       {:ecto, "~> 3.11"},
       {:ecto_sql, "~> 3.11"},
       {:excoveralls, "~> 0.16", only: :test},
@@ -111,7 +111,7 @@ defmodule ExBackend.Mixfile do
       {:ranch, "~> 2.2.0"},
       {:sigaws, "~> 0.7.2"},
       {:ssl_verify_fun, "~> 1.1"},
-      {:step_flow, "1.9.0"},
+      {:step_flow, "1.9.1-rc1"},
       {:sobelow, "~> 0.8", only: :dev},
       {:uuid, "~> 1.1"}
     ]
