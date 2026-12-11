@@ -4,7 +4,7 @@ defmodule ExBackend.Mixfile do
   def project do
     [
       app: :ex_backend,
-      version: "1.9.0-rc21",
+      version: "1.9.0-rc22",
       elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
@@ -111,7 +111,7 @@ defmodule ExBackend.Mixfile do
       {:ranch, "~> 2.2.0"},
       {:sigaws, "~> 0.7.2"},
       {:ssl_verify_fun, "~> 1.1"},
-      {:step_flow, "1.9.1-rc1"},
+      {:step_flow, "1.9.1-rc2"},
       {:sobelow, "~> 0.8", only: :dev},
       {:uuid, "~> 1.1"}
     ]
